@@ -11,6 +11,7 @@ export default defineConfig({
     emptyOutDir: false
   },
   server: {
+    strictPort: true,
     port: 5173,
     // add quarkus as an /api proxy
     proxy: {
@@ -18,6 +19,10 @@ export default defineConfig({
         target: 'http://localhost:8080',
         changeOrigin: true
       }
-    }
+    },
+    forwardConsole: {
+      unhandledErrors: true,
+      logLevels: ['warn', 'error'],
+    },
   }
 })

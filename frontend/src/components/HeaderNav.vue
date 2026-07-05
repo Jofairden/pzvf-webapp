@@ -9,7 +9,7 @@ const go = (tab: 'shop' | 'auctions') => emit('navigate', tab)
   <nav class="topbar">
     <div class="brand">
       <span class="logo">📮</span>
-      <strong>PZVF Stamps</strong>
+      <strong>Postzegelveiling Friesland</strong>
     </div>
     <ul class="tabs">
       <li>
