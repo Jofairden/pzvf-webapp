@@ -1,0 +1,4 @@
+**/*/.vite
+**/*/.junie
+.quarkus
+backend/src/main/resources/META-INF

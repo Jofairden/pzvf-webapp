@@ -4,11 +4,17 @@
     <option name="autoReloadType" value="SELECTIVE" />
   </component>
   <component name="ChangeListManager">
-    <list default="true" id="4d8ba30c-d9fa-4736-9c3e-025a66ae472a" name="Changes" comment="Initial commit">
-      <change afterPath="$PROJECT_DIR$/backend/src/main/java/nl/pzvf/SpaFallbackResource.java" afterDir="false" />
+    <list default="true" id="4d8ba30c-d9fa-4736-9c3e-025a66ae472a" name="Changes" comment="Link Vite frontend build to Quarkus and setup the api proxy">
+      <change afterPath="$PROJECT_DIR$/.gitignore" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/README.md" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/package.json" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/.idea/workspace.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/workspace.xml" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/backend/pom.xml" beforeDir="false" afterPath="$PROJECT_DIR$/backend/pom.xml" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/backend/src/main/resources/application.properties" beforeDir="false" afterPath="$PROJECT_DIR$/backend/src/main/resources/application.properties" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/frontend/index.html" beforeDir="false" afterPath="$PROJECT_DIR$/frontend/index.html" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/frontend/package-lock.json" beforeDir="false" afterPath="$PROJECT_DIR$/frontend/package-lock.json" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/frontend/package.json" beforeDir="false" afterPath="$PROJECT_DIR$/frontend/package.json" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/frontend/src/App.vue" beforeDir="false" afterPath="$PROJECT_DIR$/frontend/src/App.vue" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/frontend/vite.config.ts" beforeDir="false" afterPath="$PROJECT_DIR$/frontend/vite.config.ts" afterDir="false" />
     </list>
     <option name="SHOW_DIALOG" value="false" />
@@ -17,6 +23,7 @@
     <option name="LAST_RESOLUTION" value="IGNORE" />
   </component>
   <component name="EmbeddingIndexingInfo">
+    <option name="cachedIndexableFilesCount" value="26" />
     <option name="fileBasedEmbeddingIndicesEnabled" value="true" />
   </component>
   <component name="Git.Settings">
@@ -35,62 +42,65 @@
   </component>
   <component name="NextEditCompletionFeaturesState">
     <decayedCancelled>
-      <entry key="MS100" value="1.0000000000122304" />
-      <entry key="MS500" value="1.0353085221434049" />
-      <entry key="S2" value="4.478770470247984" />
-      <entry key="S5" value="11.709323040888691" />
-      <entry key="S10" value="17.37321691696903" />
-      <entry key="S30" value="26.385940584833598" />
-      <entry key="S60" value="39.700028728525076" />
-      <entry key="M2" value="69.36562939301918" />
-      <entry key="M5" value="160.0973888053152" />
-      <entry key="M10" value="296.50996463035597" />
-      <entry key="M15" value="392.12845972698517" />
-      <entry key="M30" value="540.5435460769564" />
-      <entry key="H1" value="644.4814723003317" />
-      <entry key="H2" value="706.3404408323988" />
-      <entry key="H4" value="740.1318209296231" />
-      <entry key="D1" value="769.8720261976957" />
-      <entry key="W1" value="775.1208260031922" />
+      <entry key="MS100" value="4.105943336259282E-4" />
+      <entry key="MS500" value="0.22329045381208584" />
+      <entry key="S2" value="1.0152226361734091" />
+      <entry key="S5" value="1.5036553424380616" />
+      <entry key="S10" value="1.7300145402880895" />
+      <entry key="S30" value="1.983975709248055" />
+      <entry key="S60" value="4.663756164938144" />
+      <entry key="M2" value="29.307114738865465" />
+      <entry key="M5" value="155.86193502509437" />
+      <entry key="M10" value="360.3518570553833" />
+      <entry key="M15" value="539.0068701306907" />
+      <entry key="M30" value="926.2952733817256" />
+      <entry key="H1" value="1313.2569544961102" />
+      <entry key="H2" value="1602.3632381349496" />
+      <entry key="H4" value="1781.66619271604" />
+      <entry key="D1" value="1953.039909285962" />
+      <entry key="W1" value="1984.6620184571452" />
     </decayedCancelled>
     <decayedSelected>
-      <entry key="MS100" value="0.0" />
-      <entry key="MS500" value="0.0" />
-      <entry key="S2" value="0.0" />
-      <entry key="S5" value="0.0" />
-      <entry key="S10" value="0.0" />
-      <entry key="S30" value="0.0" />
-      <entry key="S60" value="0.0" />
-      <entry key="M2" value="0.0" />
-      <entry key="M5" value="0.0" />
-      <entry key="M10" value="0.0" />
-      <entry key="M15" value="0.0" />
-      <entry key="M30" value="0.0" />
-      <entry key="H1" value="0.0" />
-      <entry key="H2" value="0.0" />
-      <entry key="H4" value="0.0" />
-      <entry key="D1" value="0.0" />
-      <entry key="W1" value="0.0" />
+      <entry key="MS100" value="1.0000265746502002" />
+      <entry key="MS500" value="1.1495303671537194" />
+      <entry key="S2" value="2.373152749954607" />
+      <entry key="S5" value="3.5293128697358744" />
+      <entry key="S10" value="4.209491838290303" />
+      <entry key="S30" value="5.457315940029738" />
+      <entry key="S60" value="6.499929507928473" />
+      <entry key="M2" value="7.691676274938178" />
+      <entry key="M5" value="9.473020076938017" />
+      <entry key="M10" value="10.969774771242063" />
+      <entry key="M15" value="11.955675772086456" />
+      <entry key="M30" value="13.657442019133228" />
+      <entry key="H1" value="15.027146717774954" />
+      <entry key="H2" value="15.920675549864354" />
+      <entry key="H4" value="16.434450685377925" />
+      <entry key="D1" value="16.901893898095683" />
+      <entry key="W1" value="16.985887121301943" />
     </decayedSelected>
     <decayedShown>
-      <entry key="MS100" value="0.9659363289365644" />
-      <entry key="MS500" value="1.0280971753004053" />
-      <entry key="S2" value="4.467573684269191" />
-      <entry key="S5" value="11.691948382329702" />
-      <entry key="S10" value="17.35767324597769" />
-      <entry key="S30" value="26.376508482903247" />
-      <entry key="S60" value="39.69336979033804" />
-      <entry key="M2" value="69.3606470323257" />
-      <entry key="M5" value="160.0929660788643" />
-      <entry key="M10" value="296.5057132364367" />
-      <entry key="M15" value="392.1246858842873" />
-      <entry key="M30" value="540.5409469271424" />
-      <entry key="H1" value="644.4799285730422" />
-      <entry key="H2" value="706.3395971793864" />
-      <entry key="H4" value="740.1313796178913" />
-      <entry key="D1" value="769.8719497987839" />
-      <entry key="W1" value="775.1208150174317" />
+      <entry key="MS100" value="0.03860332163440699" />
+      <entry key="MS500" value="0.84299622240634" />
+      <entry key="S2" value="3.0780300551574977" />
+      <entry key="S5" value="4.841417219231251" />
+      <entry key="S10" value="5.821689803052963" />
+      <entry key="S30" value="7.378863010373284" />
+      <entry key="S60" value="11.117654645941" />
+      <entry key="M2" value="36.961495889827304" />
+      <entry key="M5" value="165.3052720133998" />
+      <entry key="M10" value="371.2981903237608" />
+      <entry key="M15" value="550.9428392115202" />
+      <entry key="M30" value="939.9391838629368" />
+      <entry key="H1" value="1328.2757569866317" />
+      <entry key="H2" value="1618.2791979514734" />
+      <entry key="H4" value="1798.0981237229905" />
+      <entry key="D1" value="1969.9413581000936" />
+      <entry key="W1" value="2001.647841340985" />
     </decayedShown>
+  </component>
+  <component name="ProblemsViewState">
+    <option name="selectedTabId" value="AISelfReview" />
   </component>
   <component name="ProjectColorInfo">{
   &quot;associatedIndex&quot;: 4,
@@ -120,6 +130,7 @@
     "node.js.selected.package.tslint": "(autodetect)",
     "nodejs_interpreter_path": "node",
     "nodejs_package_manager_path": "npm",
+    "npm.dev.executor": "Run",
     "npm.npm dev.executor": "Run",
     "to.speed.mode.migration.done": "true",
     "ts.external.directory.path": "C:\\Users\\danie\\AppData\\Local\\Programs\\IntelliJ IDEA\\plugins\\javascript-plugin\\jsLanguageServicesImpl\\external",
@@ -131,7 +142,7 @@
       <recent name="C:\Users\danie\Documents\pzvf\backend" />
     </key>
   </component>
-  <component name="RunManager" selected="npm.npm dev">
+  <component name="RunManager" selected="npm.dev">
     <configuration default="true" type="JetRunConfigurationType">
       <method v="2">
         <option name="Make" enabled="true" />
@@ -179,6 +190,16 @@
         <option name="Make" enabled="true" />
       </method>
     </configuration>
+    <configuration name="dev" type="js.build_tools.npm" temporary="true" nameIsGenerated="true">
+      <package-json value="$PROJECT_DIR$/frontend/package.json" />
+      <command value="run" />
+      <scripts>
+        <script value="dev" />
+      </scripts>
+      <node-interpreter value="project" />
+      <envs />
+      <method v="2" />
+    </configuration>
     <configuration name="npm dev" type="js.build_tools.npm">
       <package-json value="$PROJECT_DIR$/package.json" />
       <command value="run" />
@@ -189,6 +210,11 @@
       <envs />
       <method v="2" />
     </configuration>
+    <recent_temporary>
+      <list>
+        <item itemvalue="npm.dev" />
+      </list>
+    </recent_temporary>
   </component>
   <component name="SharedIndexes">
     <attachedChunks>
@@ -206,7 +232,7 @@
       <option name="presentableId" value="Default" />
       <updated>1783263893140</updated>
       <workItem from="1783263894167" duration="1116000" />
-      <workItem from="1783265067068" duration="1254000" />
+      <workItem from="1783265067068" duration="3908000" />
     </task>
     <task id="LOCAL-00001" summary="Initial commit">
       <option name="closed" value="true" />
@@ -216,14 +242,29 @@
       <option name="project" value="LOCAL" />
       <updated>1783265497469</updated>
     </task>
-    <option name="localTasksCounter" value="2" />
+    <task id="LOCAL-00002" summary="Link Vite frontend build to Quarkus and setup the api proxy">
+      <option name="closed" value="true" />
+      <created>1783266354917</created>
+      <option name="number" value="00002" />
+      <option name="presentableId" value="LOCAL-00002" />
+      <option name="project" value="LOCAL" />
+      <updated>1783266354917</updated>
+    </task>
+    <option name="localTasksCounter" value="3" />
     <servers />
   </component>
   <component name="TypeScriptGeneratedFilesManager">
     <option name="version" value="3" />
   </component>
+  <component name="UnknownFeatures">
+    <option featureType="dependencySupport" implementationName="java:jakarta.enterprise:jakarta.enterprise.cdi-api" />
+    <option featureType="dependencySupport" implementationName="java:io.quarkus:quarkus-core" />
+    <option featureType="dependencySupport" implementationName="java:io.smallrye.reactive:mutiny" />
+    <option featureType="dependencySupport" implementationName="java:jakarta.ws.rs:jakarta.ws.rs-api" />
+  </component>
   <component name="VcsManagerConfiguration">
     <MESSAGE value="Initial commit" />
-    <option name="LAST_COMMIT_MESSAGE" value="Initial commit" />
+    <MESSAGE value="Link Vite frontend build to Quarkus and setup the api proxy" />
+    <option name="LAST_COMMIT_MESSAGE" value="Link Vite frontend build to Quarkus and setup the api proxy" />
   </component>
 </project>
