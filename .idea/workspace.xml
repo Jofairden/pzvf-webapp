@@ -4,11 +4,27 @@
     <option name="autoReloadType" value="SELECTIVE" />
   </component>
   <component name="ChangeListManager">
-    <list default="true" id="4d8ba30c-d9fa-4736-9c3e-025a66ae472a" name="Changes" comment="Add support for hot reloads">
+    <list default="true" id="4d8ba30c-d9fa-4736-9c3e-025a66ae472a" name="Changes" comment="README update">
+      <change afterPath="$PROJECT_DIR$/.idea/kotlinc.xml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/.idea/modules.xml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/backend/package.json" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/backend/src/main/kotlin/nl/pzvf/domain/site/SiteMetadata.kt" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/backend/src/main/kotlin/nl/pzvf/endpoints/SiteResource.kt" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/frontend/env.d.ts" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/frontend/frontend.iml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/frontend/src/composables/useWebsiteMatadata.ts" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/.idea/compiler.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/compiler.xml" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/.idea/encodings.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/encodings.xml" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/.idea/misc.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/misc.xml" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/.idea/workspace.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/workspace.xml" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/README.md" beforeDir="false" afterPath="$PROJECT_DIR$/README.md" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/backend/pom.xml" beforeDir="false" afterPath="$PROJECT_DIR$/backend/pom.xml" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/backend/src/main/java/nl/pzvf/GreetingResource.java" beforeDir="false" afterPath="$PROJECT_DIR$/backend/src/main/java/nl/pzvf/GreetingResource.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/frontend/package-lock.json" beforeDir="false" afterPath="$PROJECT_DIR$/frontend/package-lock.json" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/frontend/package.json" beforeDir="false" afterPath="$PROJECT_DIR$/frontend/package.json" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/frontend/src/App.vue" beforeDir="false" afterPath="$PROJECT_DIR$/frontend/src/App.vue" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/frontend/src/components/HeaderNav.vue" beforeDir="false" afterPath="$PROJECT_DIR$/frontend/src/components/HeaderNav.vue" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/frontend/vite.config.ts" beforeDir="false" afterPath="$PROJECT_DIR$/frontend/vite.config.ts" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/frontend/tsconfig.app.json" beforeDir="false" afterPath="$PROJECT_DIR$/frontend/tsconfig.app.json" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/frontend/tsconfig.node.json" beforeDir="false" afterPath="$PROJECT_DIR$/frontend/tsconfig.node.json" afterDir="false" />
     </list>
     <option name="SHOW_DIALOG" value="false" />
     <option name="HIGHLIGHT_CONFLICTS" value="true" />
@@ -16,8 +32,17 @@
     <option name="LAST_RESOLUTION" value="IGNORE" />
   </component>
   <component name="EmbeddingIndexingInfo">
-    <option name="cachedIndexableFilesCount" value="26" />
+    <option name="cachedIndexableFilesCount" value="81" />
     <option name="fileBasedEmbeddingIndicesEnabled" value="true" />
+  </component>
+  <component name="FileTemplateManagerImpl">
+    <option name="RECENT_TEMPLATES">
+      <list>
+        <option value="Kotlin Class" />
+        <option value="Kotlin Data Class" />
+        <option value="package.json" />
+      </list>
+    </option>
   </component>
   <component name="Git.Settings">
     <option name="RECENT_GIT_ROOT_PATH" value="$PROJECT_DIR$" />
@@ -35,61 +60,61 @@
   </component>
   <component name="NextEditCompletionFeaturesState">
     <decayedCancelled>
-      <entry key="MS100" value="1.000000000000001" />
-      <entry key="MS500" value="1.0013546983276063" />
-      <entry key="S2" value="1.7370304024505174" />
-      <entry key="S5" value="5.416437971660446" />
-      <entry key="S10" value="10.795456879466816" />
-      <entry key="S30" value="27.347140041767567" />
-      <entry key="S60" value="48.20595082775865" />
-      <entry key="M2" value="81.00844583979425" />
-      <entry key="M5" value="141.04181412660213" />
-      <entry key="M10" value="250.04300065364328" />
-      <entry key="M15" value="385.5660483971749" />
-      <entry key="M30" value="770.6044304282569" />
-      <entry key="H1" value="1242.7743180618377" />
-      <entry key="H2" value="1638.8917012975353" />
-      <entry key="H4" value="1900.4087566772123" />
-      <entry key="D1" value="2160.6310463669715" />
-      <entry key="W1" value="2209.6878420316834" />
+      <entry key="MS100" value="3.2371799916998914E-101" />
+      <entry key="MS500" value="7.980560044153542E-21" />
+      <entry key="S2" value="9.451665479918735E-6" />
+      <entry key="S5" value="0.009776949228717493" />
+      <entry key="S10" value="0.09910353710915783" />
+      <entry key="S30" value="2.5949350387058914" />
+      <entry key="S60" value="24.142626012020227" />
+      <entry key="M2" value="80.49344820543344" />
+      <entry key="M5" value="178.69255990669905" />
+      <entry key="M10" value="302.93255281218745" />
+      <entry key="M15" value="437.16822223620545" />
+      <entry key="M30" value="847.5905476502057" />
+      <entry key="H1" value="1487.018642977084" />
+      <entry key="H2" value="2152.8767574645976" />
+      <entry key="H4" value="2656.5626508961777" />
+      <entry key="D1" value="3207.116053209116" />
+      <entry key="W1" value="3316.32670847802" />
     </decayedCancelled>
     <decayedSelected>
-      <entry key="MS100" value="0.0" />
-      <entry key="MS500" value="0.0" />
-      <entry key="S2" value="1.138450123621088E-191" />
-      <entry key="S5" value="1.0473346840895536E-76" />
-      <entry key="S10" value="2.2931229188958715E-38" />
-      <entry key="S30" value="9.602367388446074E-13" />
-      <entry key="S60" value="2.7265172973487442E-6" />
-      <entry key="M2" value="0.004981622368083061" />
-      <entry key="M5" value="0.5023754171820476" />
-      <entry key="M10" value="2.5261996573144487" />
-      <entry key="M15" value="4.4918037101509665" />
-      <entry key="M30" value="8.37129575744718" />
-      <entry key="H1" value="11.764898557759285" />
-      <entry key="H2" value="14.086961315106912" />
-      <entry key="H4" value="15.459060883383996" />
-      <entry key="D1" value="16.730414092297853" />
-      <entry key="W1" value="16.961160546069664" />
+      <entry key="MS100" value="1.0" />
+      <entry key="MS500" value="1.0000000000000615" />
+      <entry key="S2" value="1.000607943130194" />
+      <entry key="S5" value="1.083864320193612" />
+      <entry key="S10" value="1.4825032672358351" />
+      <entry key="S30" value="2.633936372592223" />
+      <entry key="S60" value="3.3318911996282856" />
+      <entry key="M2" value="3.941414288035422" />
+      <entry key="M5" value="4.820978928864887" />
+      <entry key="M10" value="6.632179949494459" />
+      <entry key="M15" value="8.778635671080448" />
+      <entry key="M30" value="14.685653914073315" />
+      <entry key="H1" value="22.04278584494105" />
+      <entry key="H2" value="28.400669383589552" />
+      <entry key="H4" value="32.692229428219974" />
+      <entry key="D1" value="37.03365553784668" />
+      <entry key="W1" value="37.859784151941845" />
     </decayedSelected>
     <decayedShown>
-      <entry key="MS100" value="0.9592641193252655" />
-      <entry key="MS500" value="0.993060724748114" />
-      <entry key="S2" value="1.7334730157087777" />
-      <entry key="S5" value="5.41151147124477" />
-      <entry key="S10" value="10.790110850545288" />
-      <entry key="S30" value="27.342229283662896" />
-      <entry key="S60" value="48.20145701704822" />
-      <entry key="M2" value="81.00922100395508" />
-      <entry key="M5" value="141.53907134879185" />
-      <entry key="M10" value="252.56118937804158" />
-      <entry key="M15" value="390.0484227547595" />
-      <entry key="M30" value="778.9662403577623" />
-      <entry key="H1" value="1254.5320344893591" />
-      <entry key="H2" value="1652.974150688207" />
-      <entry key="H4" value="1915.8652739146562" />
-      <entry key="D1" value="2177.3609904233936" />
-      <entry key="W1" value="2226.6489342105006" />
+      <entry key="MS100" value="1.5729760059987235E-7" />
+      <entry key="MS500" value="0.0435857395734664" />
+      <entry key="S2" value="0.4573669243730656" />
+      <entry key="S5" value="0.8138628671053189" />
+      <entry key="S10" value="1.4016123494524981" />
+      <entry key="S30" value="5.13394748131065" />
+      <entry key="S60" value="27.414845261132264" />
+      <entry key="M2" value="84.39788777279645" />
+      <entry key="M5" value="183.49305571869775" />
+      <entry key="M10" value="309.54882414806" />
+      <entry key="M15" value="445.9319232682696" />
+      <entry key="M30" value="862.2625906165529" />
+      <entry key="H1" value="1509.050456194152" />
+      <entry key="H2" value="2181.2699934845336" />
+      <entry key="H4" value="2689.2504725418403" />
+      <entry key="D1" value="3244.148853397904" />
+      <entry key="W1" value="3354.1863670912953" />
     </decayedShown>
   </component>
   <component name="ProblemsViewState">
@@ -110,11 +135,14 @@
     "RunOnceActivity.MCP Project settings loaded": "true",
     "RunOnceActivity.ShowReadmeOnStart": "true",
     "RunOnceActivity.TerminalTabsStorage.copyFrom.TerminalArrangementManager.252": "true",
+    "RunOnceActivity.git.unshallow": "true",
     "RunOnceActivity.typescript.service.memoryLimit.init": "true",
+    "SHARE_PROJECT_CONFIGURATION_FILES": "true",
     "codeWithMe.voiceChat.enabledByDefault": "false",
     "com.intellij.ml.llm.matterhorn.ej.ui.settings.DefaultModelSelectionForGA.v1": "true",
     "git-widget-placeholder": "master",
     "ignore.virus.scanning.warn.message": "true",
+    "javascript.preferred.runtime.type.id": "node",
     "junie.onboarding.icon.badge.shown": "true",
     "kotlin-language-version-configured": "true",
     "node.js.detected.package.eslint": "true",
@@ -123,10 +151,15 @@
     "node.js.selected.package.tslint": "(autodetect)",
     "nodejs_interpreter_path": "node",
     "nodejs_package_manager_path": "npm",
+    "npm.build.executor": "Run",
     "npm.dev.executor": "Run",
     "npm.npm dev.executor": "Run",
+    "project.structure.last.edited": "Problems",
+    "project.structure.proportion": "0.15",
+    "project.structure.side.proportion": "0.2",
+    "settings.editor.selected.configurable": "settings.vite",
     "to.speed.mode.migration.done": "true",
-    "ts.external.directory.path": "C:\\Users\\danie\\AppData\\Local\\Programs\\IntelliJ IDEA\\plugins\\javascript-plugin\\jsLanguageServicesImpl\\external",
+    "ts.external.directory.path": "C:\\Users\\danie\\AppData\\Roaming\\npm\\node_modules\\typescript\\lib",
     "vue.rearranger.settings.migration": "true"
   }
 }]]></component>
@@ -135,7 +168,7 @@
       <recent name="C:\Users\danie\Documents\pzvf\backend" />
     </key>
   </component>
-  <component name="RunManager" selected="npm.dev">
+  <component name="RunManager" selected="npm.build">
     <configuration default="true" type="JetRunConfigurationType">
       <method v="2">
         <option name="Make" enabled="true" />
@@ -183,6 +216,16 @@
         <option name="Make" enabled="true" />
       </method>
     </configuration>
+    <configuration name="build" type="js.build_tools.npm" temporary="true" nameIsGenerated="true">
+      <package-json value="$PROJECT_DIR$/frontend/package.json" />
+      <command value="run" />
+      <scripts>
+        <script value="build" />
+      </scripts>
+      <node-interpreter value="project" />
+      <envs />
+      <method v="2" />
+    </configuration>
     <configuration name="dev" type="js.build_tools.npm" temporary="true" nameIsGenerated="true">
       <package-json value="$PROJECT_DIR$/frontend/package.json" />
       <command value="run" />
@@ -205,6 +248,7 @@
     </configuration>
     <recent_temporary>
       <list>
+        <item itemvalue="npm.build" />
         <item itemvalue="npm.dev" />
       </list>
     </recent_temporary>
@@ -225,7 +269,9 @@
       <option name="presentableId" value="Default" />
       <updated>1783263893140</updated>
       <workItem from="1783263894167" duration="1116000" />
-      <workItem from="1783265067068" duration="5178000" />
+      <workItem from="1783265067068" duration="6928000" />
+      <workItem from="1783272037321" duration="639000" />
+      <workItem from="1783272696548" duration="1580000" />
     </task>
     <task id="LOCAL-00001" summary="Initial commit">
       <option name="closed" value="true" />
@@ -251,7 +297,15 @@
       <option name="project" value="LOCAL" />
       <updated>1783269068544</updated>
     </task>
-    <option name="localTasksCounter" value="4" />
+    <task id="LOCAL-00004" summary="README update">
+      <option name="closed" value="true" />
+      <created>1783270327803</created>
+      <option name="number" value="00004" />
+      <option name="presentableId" value="LOCAL-00004" />
+      <option name="project" value="LOCAL" />
+      <updated>1783270327803</updated>
+    </task>
+    <option name="localTasksCounter" value="5" />
     <servers />
   </component>
   <component name="TypeScriptGeneratedFilesManager">
@@ -267,6 +321,15 @@
     <MESSAGE value="Initial commit" />
     <MESSAGE value="Link Vite frontend build to Quarkus and setup the api proxy" />
     <MESSAGE value="Add support for hot reloads" />
-    <option name="LAST_COMMIT_MESSAGE" value="Add support for hot reloads" />
+    <MESSAGE value="README update" />
+    <option name="LAST_COMMIT_MESSAGE" value="README update" />
+  </component>
+  <component name="VueSettings">
+    <option name="tsPluginPreviewEnabled" value="false" />
+    <option name="tsPluginVersion" value="V3_2_4" />
+  </component>
+  <component name="XSLT-Support.FileAssociations.UIState">
+    <expand />
+    <select />
   </component>
 </project>

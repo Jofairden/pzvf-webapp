@@ -1,6 +1,13 @@
 <script setup lang="ts">
-const props = defineProps<{ active: 'shop' | 'auctions' }>()
-const emit = defineEmits<{ (e: 'navigate', tab: 'shop' | 'auctions'): void }>()
+
+const props = defineProps<{
+  active: 'shop' | 'auctions',
+  title: string
+}>()
+
+const emit = defineEmits<{
+  (e: 'navigate', tab: 'shop' | 'auctions'): void
+}>()
 
 const go = (tab: 'shop' | 'auctions') => emit('navigate', tab)
 </script>
@@ -9,7 +16,7 @@ const go = (tab: 'shop' | 'auctions') => emit('navigate', tab)
   <nav class="topbar">
     <div class="brand">
       <span class="logo">📮</span>
-      <strong>Postzegelveiling Friesland</strong>
+      <strong>{{ props.title || 'Postzegelhandel H. Zondervan Friesland' }}</strong>
     </div>
     <ul class="tabs">
       <li>
