@@ -1,13 +1,22 @@
-import { ref, watch } from 'vue'
+import { ref, watch, computed } from 'vue'
+
+interface CustomMetadata {
+    title?: string
+    description?: string
+    keywords?: string[]
+    image?: string
+}
+
+const DEFAULT_TITLE = 'Postzegelveiling Friesland'
 
 export function useWebsiteMetadata() {
-    const DEFAULT_TITLE = 'Postzegelveiling Friesland'
-    const websiteTitle = ref(DEFAULT_TITLE)
+    const apiData = ref<CustomMetadata>({})
+    const overrideData = ref<CustomMetadata | null>(null)
 
-    /**
-     * Updates or creates any meta tag dynamically.
-     * Supports standard tags (name) and Open Graph tags (property).
-     */
+    const activeTitle = computed(() => overrideData.value?.title || apiData.value.title || DEFAULT_TITLE)
+    const activeDescription = computed(() => overrideData.value?.description || apiData.value.description || '')
+    const activeKeywords = computed(() => (overrideData.value?.keywords || apiData.value.keywords || []).join(', '))
+
     const updateMetaTag = (attributeType: 'name' | 'property', key: string, content: string) => {
         if (!content) return
         const element = document.querySelector(`meta[${attributeType}="${key}"]`) as HTMLMetaElement | null
@@ -25,39 +34,40 @@ export function useWebsiteMetadata() {
         try {
             const response = await fetch('/api/site/metadata')
             if (!response.ok) throw new Error(`HTTP error! Status: ${response.status}`)
-
-            const data = await response.json()
-
-            // Extract values with default fallbacks
-            const title = data.title || DEFAULT_TITLE
-            const description = data.description || 'Default Description'
-            const keywordsArray = data.keywords || []
-
-            // Sync reactive ref state
-            websiteTitle.value = title
-
-            // Update native DOM elements
-            updateMetaTag('name', 'description', description)
-            updateMetaTag('name', 'keywords', keywordsArray.join(', '))
-
-            // Update Open Graph Social Tags
-            updateMetaTag('property', 'og:title', title)
-            updateMetaTag('property', 'og:description', description)
+            apiData.value = await response.json()
         } catch (error) {
             console.error('Failed to fetch website metadata:', error)
-            websiteTitle.value = DEFAULT_TITLE
         }
     }
 
-    // Synchronize document title with the reactive ref changes automatically
-    watch(websiteTitle, (newTitle) => {
-        const finalTitle = newTitle || DEFAULT_TITLE
-        document.title = finalTitle
-        updateMetaTag('property', 'og:title', finalTitle)
+    const setOverrideMetadata = (data: CustomMetadata) => { overrideData.value = data }
+    const clearOverrideMetadata = () => { overrideData.value = null }
+
+    watch([activeTitle, activeDescription, activeKeywords], () => {
+        document.title = activeTitle.value
+        updateMetaTag('name', 'description', activeDescription.value)
+        updateMetaTag('name', 'keywords', activeKeywords.value)
+        updateMetaTag('property', 'og:title', activeTitle.value)
+        updateMetaTag('property', 'og:description', activeDescription.value)
     }, { immediate: true })
 
+    // -------------------------------------------------------------
+    // VITE HOT RELOAD BRIDGE
+    // -------------------------------------------------------------
+    if (import.meta.hot) {
+        import.meta.hot.on('backend-api-updated', () => {
+            // Small buffer allows Quarkus Dev mode to compile and hot-swap the Java classes
+            setTimeout(async () => {
+                console.log('🔄 Re-fetching metadata from freshly compiled Quarkus endpoint...')
+                await fetchMetadata()
+            }, 2500)
+        })
+    }
+
     return {
-        websiteTitle,
-        fetchMetadata
+        websiteTitle: activeTitle,
+        fetchMetadata,
+        setOverrideMetadata,
+        clearOverrideMetadata
     }
 }

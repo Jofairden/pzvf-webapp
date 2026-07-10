@@ -4,35 +4,29 @@
     <option name="autoReloadType" value="SELECTIVE" />
   </component>
   <component name="ChangeListManager">
-    <list default="true" id="4d8ba30c-d9fa-4736-9c3e-025a66ae472a" name="Changes" comment="README update">
-      <change afterPath="$PROJECT_DIR$/.idea/kotlinc.xml" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/.idea/modules.xml" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/backend/package.json" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/backend/src/main/kotlin/nl/pzvf/domain/site/SiteMetadata.kt" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/backend/src/main/kotlin/nl/pzvf/endpoints/SiteResource.kt" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/frontend/env.d.ts" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/frontend/frontend.iml" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/frontend/src/composables/useWebsiteMatadata.ts" afterDir="false" />
+    <list default="true" id="4d8ba30c-d9fa-4736-9c3e-025a66ae472a" name="Changes" comment="Retrieve website metadata from /api/site/metadata">
+      <change afterPath="$PROJECT_DIR$/backend/src/main/kotlin/nl/pzvf/infastructure/ViteLiveReloadTrigger.kt" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/.idea/compiler.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/compiler.xml" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/.idea/encodings.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/encodings.xml" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/.idea/misc.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/misc.xml" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/.idea/kotlinc.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/kotlinc.xml" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/.idea/workspace.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/workspace.xml" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/backend/pom.xml" beforeDir="false" afterPath="$PROJECT_DIR$/backend/pom.xml" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/backend/src/main/java/nl/pzvf/GreetingResource.java" beforeDir="false" afterPath="$PROJECT_DIR$/backend/src/main/java/nl/pzvf/GreetingResource.java" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/frontend/package-lock.json" beforeDir="false" afterPath="$PROJECT_DIR$/frontend/package-lock.json" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/frontend/package.json" beforeDir="false" afterPath="$PROJECT_DIR$/frontend/package.json" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/frontend/src/App.vue" beforeDir="false" afterPath="$PROJECT_DIR$/frontend/src/App.vue" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/frontend/src/components/HeaderNav.vue" beforeDir="false" afterPath="$PROJECT_DIR$/frontend/src/components/HeaderNav.vue" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/frontend/tsconfig.app.json" beforeDir="false" afterPath="$PROJECT_DIR$/frontend/tsconfig.app.json" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/frontend/tsconfig.node.json" beforeDir="false" afterPath="$PROJECT_DIR$/frontend/tsconfig.node.json" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/backend/src/main/kotlin/nl/pzvf/endpoints/SiteResource.kt" beforeDir="false" afterPath="$PROJECT_DIR$/backend/src/main/kotlin/nl/pzvf/endpoints/SiteResource.kt" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/backend/src/main/resources/application.properties" beforeDir="false" afterPath="$PROJECT_DIR$/backend/src/main/resources/application.properties" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/frontend/src/composables/useWebsiteMatadata.ts" beforeDir="false" afterPath="$PROJECT_DIR$/frontend/src/composables/useWebsiteMatadata.ts" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/frontend/src/main.ts" beforeDir="false" afterPath="$PROJECT_DIR$/frontend/src/main.ts" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/frontend/vite.config.ts" beforeDir="false" afterPath="$PROJECT_DIR$/frontend/vite.config.ts" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/package.json" beforeDir="false" afterPath="$PROJECT_DIR$/package.json" afterDir="false" />
     </list>
     <option name="SHOW_DIALOG" value="false" />
     <option name="HIGHLIGHT_CONFLICTS" value="true" />
     <option name="HIGHLIGHT_NON_ACTIVE_CHANGELIST" value="false" />
     <option name="LAST_RESOLUTION" value="IGNORE" />
   </component>
+  <component name="CompilerWorkspaceConfiguration">
+    <option name="MAKE_PROJECT_ON_SAVE" value="true" />
+  </component>
   <component name="EmbeddingIndexingInfo">
-    <option name="cachedIndexableFilesCount" value="81" />
+    <option name="cachedIndexableFilesCount" value="87" />
     <option name="fileBasedEmbeddingIndicesEnabled" value="true" />
   </component>
   <component name="FileTemplateManagerImpl">
@@ -60,61 +54,61 @@
   </component>
   <component name="NextEditCompletionFeaturesState">
     <decayedCancelled>
-      <entry key="MS100" value="3.2371799916998914E-101" />
-      <entry key="MS500" value="7.980560044153542E-21" />
-      <entry key="S2" value="9.451665479918735E-6" />
-      <entry key="S5" value="0.009776949228717493" />
-      <entry key="S10" value="0.09910353710915783" />
-      <entry key="S30" value="2.5949350387058914" />
-      <entry key="S60" value="24.142626012020227" />
-      <entry key="M2" value="80.49344820543344" />
-      <entry key="M5" value="178.69255990669905" />
-      <entry key="M10" value="302.93255281218745" />
-      <entry key="M15" value="437.16822223620545" />
-      <entry key="M30" value="847.5905476502057" />
-      <entry key="H1" value="1487.018642977084" />
-      <entry key="H2" value="2152.8767574645976" />
-      <entry key="H4" value="2656.5626508961777" />
-      <entry key="D1" value="3207.116053209116" />
-      <entry key="W1" value="3316.32670847802" />
+      <entry key="MS100" value="1.0" />
+      <entry key="MS500" value="1.0" />
+      <entry key="S2" value="1.0" />
+      <entry key="S5" value="1.0000001754175747" />
+      <entry key="S10" value="1.0020763895526636" />
+      <entry key="S30" value="2.2778751520826512" />
+      <entry key="S60" value="7.803805531480802" />
+      <entry key="M2" value="18.566095932309068" />
+      <entry key="M5" value="72.50199347873593" />
+      <entry key="M10" value="214.00388306305572" />
+      <entry key="M15" value="341.01072895371885" />
+      <entry key="M30" value="668.0313111983801" />
+      <entry key="H1" value="1283.2507248110146" />
+      <entry key="H2" value="2144.257439610127" />
+      <entry key="H4" value="2943.352030241718" />
+      <entry key="D1" value="3954.405125448564" />
+      <entry key="W1" value="4171.37081873427" />
     </decayedCancelled>
     <decayedSelected>
-      <entry key="MS100" value="1.0" />
-      <entry key="MS500" value="1.0000000000000615" />
-      <entry key="S2" value="1.000607943130194" />
-      <entry key="S5" value="1.083864320193612" />
-      <entry key="S10" value="1.4825032672358351" />
-      <entry key="S30" value="2.633936372592223" />
-      <entry key="S60" value="3.3318911996282856" />
-      <entry key="M2" value="3.941414288035422" />
-      <entry key="M5" value="4.820978928864887" />
-      <entry key="M10" value="6.632179949494459" />
-      <entry key="M15" value="8.778635671080448" />
-      <entry key="M30" value="14.685653914073315" />
-      <entry key="H1" value="22.04278584494105" />
-      <entry key="H2" value="28.400669383589552" />
-      <entry key="H4" value="32.692229428219974" />
-      <entry key="D1" value="37.03365553784668" />
-      <entry key="W1" value="37.859784151941845" />
+      <entry key="MS100" value="0.0" />
+      <entry key="MS500" value="0.0" />
+      <entry key="S2" value="8.578512903158782E-122" />
+      <entry key="S5" value="3.7442496988708875E-49" />
+      <entry key="S10" value="6.1190274544823545E-25" />
+      <entry key="S30" value="8.489735240995516E-9" />
+      <entry key="S60" value="9.216680243546978E-5" />
+      <entry key="M2" value="0.009884047896141368" />
+      <entry key="M5" value="0.23991806562599166" />
+      <entry key="M10" value="1.1593553754720616" />
+      <entry key="M15" value="2.489149711991924" />
+      <entry key="M30" value="7.599136914323998" />
+      <entry key="H1" value="17.314787786269296" />
+      <entry key="H2" value="28.88465326910903" />
+      <entry key="H4" value="38.38003565614394" />
+      <entry key="D1" value="49.36634171090308" />
+      <entry key="W1" value="51.613617432421115" />
     </decayedSelected>
     <decayedShown>
-      <entry key="MS100" value="1.5729760059987235E-7" />
-      <entry key="MS500" value="0.0435857395734664" />
-      <entry key="S2" value="0.4573669243730656" />
-      <entry key="S5" value="0.8138628671053189" />
-      <entry key="S10" value="1.4016123494524981" />
-      <entry key="S30" value="5.13394748131065" />
-      <entry key="S60" value="27.414845261132264" />
-      <entry key="M2" value="84.39788777279645" />
-      <entry key="M5" value="183.49305571869775" />
-      <entry key="M10" value="309.54882414806" />
-      <entry key="M15" value="445.9319232682696" />
-      <entry key="M30" value="862.2625906165529" />
-      <entry key="H1" value="1509.050456194152" />
-      <entry key="H2" value="2181.2699934845336" />
-      <entry key="H4" value="2689.2504725418403" />
-      <entry key="D1" value="3244.148853397904" />
-      <entry key="W1" value="3354.1863670912953" />
+      <entry key="MS100" value="0.8950250709279725" />
+      <entry key="MS500" value="0.9780634734473393" />
+      <entry key="S2" value="0.9944701686732144" />
+      <entry key="S5" value="0.9977845616789338" />
+      <entry key="S10" value="1.0009633888621765" />
+      <entry key="S30" value="2.2766664483251016" />
+      <entry key="S60" value="7.801064586277196" />
+      <entry key="M2" value="18.571365575062792" />
+      <entry key="M5" value="72.73578517507222" />
+      <entry key="M10" value="215.15499570023684" />
+      <entry key="M15" value="343.490033882312" />
+      <entry key="M30" value="675.6184864229888" />
+      <entry key="H1" value="1300.5535633141742" />
+      <entry key="H2" value="2173.1326220301767" />
+      <entry key="H4" value="2981.7258771476218" />
+      <entry key="D1" value="4003.770150645627" />
+      <entry key="W1" value="4222.984239670985" />
     </decayedShown>
   </component>
   <component name="ProblemsViewState">
@@ -154,10 +148,10 @@
     "npm.build.executor": "Run",
     "npm.dev.executor": "Run",
     "npm.npm dev.executor": "Run",
-    "project.structure.last.edited": "Problems",
+    "project.structure.last.edited": "Modules",
     "project.structure.proportion": "0.15",
     "project.structure.side.proportion": "0.2",
-    "settings.editor.selected.configurable": "settings.vite",
+    "settings.editor.selected.configurable": "kubernetes.configurable.id",
     "to.speed.mode.migration.done": "true",
     "ts.external.directory.path": "C:\\Users\\danie\\AppData\\Roaming\\npm\\node_modules\\typescript\\lib",
     "vue.rearranger.settings.migration": "true"
@@ -165,6 +159,7 @@
 }]]></component>
   <component name="RecentsManager">
     <key name="MoveFile.RECENT_KEYS">
+      <recent name="C:\Users\danie\Documents\pzvf\backend\src\main\META-INF\" />
       <recent name="C:\Users\danie\Documents\pzvf\backend" />
     </key>
   </component>
@@ -271,7 +266,9 @@
       <workItem from="1783263894167" duration="1116000" />
       <workItem from="1783265067068" duration="6928000" />
       <workItem from="1783272037321" duration="639000" />
-      <workItem from="1783272696548" duration="1580000" />
+      <workItem from="1783272696548" duration="8308000" />
+      <workItem from="1783681941507" duration="1323000" />
+      <workItem from="1783683286466" duration="1548000" />
     </task>
     <task id="LOCAL-00001" summary="Initial commit">
       <option name="closed" value="true" />
@@ -305,7 +302,15 @@
       <option name="project" value="LOCAL" />
       <updated>1783270327803</updated>
     </task>
-    <option name="localTasksCounter" value="5" />
+    <task id="LOCAL-00005" summary="Retrieve website metadata from /api/site/metadata">
+      <option name="closed" value="true" />
+      <created>1783274414563</created>
+      <option name="number" value="00005" />
+      <option name="presentableId" value="LOCAL-00005" />
+      <option name="project" value="LOCAL" />
+      <updated>1783274414563</updated>
+    </task>
+    <option name="localTasksCounter" value="6" />
     <servers />
   </component>
   <component name="TypeScriptGeneratedFilesManager">
@@ -322,7 +327,8 @@
     <MESSAGE value="Link Vite frontend build to Quarkus and setup the api proxy" />
     <MESSAGE value="Add support for hot reloads" />
     <MESSAGE value="README update" />
-    <option name="LAST_COMMIT_MESSAGE" value="README update" />
+    <MESSAGE value="Retrieve website metadata from /api/site/metadata" />
+    <option name="LAST_COMMIT_MESSAGE" value="Retrieve website metadata from /api/site/metadata" />
   </component>
   <component name="VueSettings">
     <option name="tsPluginPreviewEnabled" value="false" />
