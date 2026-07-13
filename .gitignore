@@ -1,5 +1,5 @@
-**/*/.vite
-**/*/.junie
+.vite
+.junie
 .quarkus
 src/main/resources/META-INF
 
