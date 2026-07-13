@@ -4,87 +4,7 @@
     <option name="autoReloadType" value="SELECTIVE" />
   </component>
   <component name="ChangeListManager">
-    <list default="true" id="4d8ba30c-d9fa-4736-9c3e-025a66ae472a" name="Changes" comment="Retrieve website metadata from /api/site/metadata">
-      <change afterPath="$PROJECT_DIR$/src/main/kotlin/nl/pzvf/QuteResource.kt" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/src/main/kotlin/nl/pzvf/domain/Stamp.kt" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/src/main/resources/application.properties" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/src/main/resources/templates/base.html" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/src/main/resources/templates/index.html" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/src/main/resources/web/app/app.css" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/src/main/resources/web/app/index.js" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/.gitignore" beforeDir="false" afterPath="$PROJECT_DIR$/.gitignore" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/.idea/encodings.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/encodings.xml" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/.idea/kotlinc.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/kotlinc.xml" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/.idea/misc.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/misc.xml" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/.idea/modules.xml" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/.idea/workspace.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/workspace.xml" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/.vite/deps/_metadata.json" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/.vite/deps/package.json" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/README.md" beforeDir="false" afterPath="$PROJECT_DIR$/README.md" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/backend/.dockerignore" beforeDir="false" afterPath="$PROJECT_DIR$/.dockerignore" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/backend/.gitignore" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/backend/.mvn/wrapper/maven-wrapper.properties" beforeDir="false" afterPath="$PROJECT_DIR$/.mvn/wrapper/maven-wrapper.properties" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/backend/README.md" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/backend/mvnw" beforeDir="false" afterPath="$PROJECT_DIR$/mvnw" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/backend/mvnw.cmd" beforeDir="false" afterPath="$PROJECT_DIR$/mvnw.cmd" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/backend/package.json" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/backend/pom.xml" beforeDir="false" afterPath="$PROJECT_DIR$/pom.xml" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/backend/src/main/docker/Dockerfile.jvm" beforeDir="false" afterPath="$PROJECT_DIR$/src/main/docker/Dockerfile.jvm" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/backend/src/main/docker/Dockerfile.legacy-jar" beforeDir="false" afterPath="$PROJECT_DIR$/src/main/docker/Dockerfile.legacy-jar" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/backend/src/main/docker/Dockerfile.native" beforeDir="false" afterPath="$PROJECT_DIR$/src/main/docker/Dockerfile.native" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/backend/src/main/docker/Dockerfile.native-micro" beforeDir="false" afterPath="$PROJECT_DIR$/src/main/docker/Dockerfile.native-micro" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/backend/src/main/kotlin/nl/pzvf/PzvfBackendApplication.kt" beforeDir="false" afterPath="$PROJECT_DIR$/src/main/kotlin/nl/pzvf/PzvfBackendApplication.kt" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/backend/src/main/kotlin/nl/pzvf/domain/Auction.kt" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/backend/src/main/kotlin/nl/pzvf/domain/FakeProductRepository.kt" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/backend/src/main/kotlin/nl/pzvf/domain/Stamp.kt" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/backend/src/main/kotlin/nl/pzvf/domain/site/SiteMetadata.kt" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/backend/src/main/kotlin/nl/pzvf/endpoints/GreetingResource.kt" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/backend/src/main/kotlin/nl/pzvf/endpoints/ProductResource.kt" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/backend/src/main/kotlin/nl/pzvf/endpoints/SiteResource.kt" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/backend/src/main/kotlin/nl/pzvf/endpoints/SpaFallbackResource.kt" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/backend/src/main/kotlin/nl/pzvf/infastructure/ViteLiveReloadTrigger.kt" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/backend/src/main/resources/application.properties" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/backend/src/test/java/nl/pzvf/GreetingResourceIT.java" beforeDir="false" afterPath="$PROJECT_DIR$/src/test/java/nl/pzvf/GreetingResourceIT.java" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/backend/src/test/java/nl/pzvf/GreetingResourceTest.java" beforeDir="false" afterPath="$PROJECT_DIR$/src/test/java/nl/pzvf/GreetingResourceTest.java" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/backend/src/test/kotlin/nl/pzvf/ExampleResourceIT.kt" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/backend/src/test/kotlin/nl/pzvf/ExampleResourceTest.kt" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/backend/src/test/kotlin/nl/pzvf/endpoints/ProductResourceTest.kt" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/frontend/.gitignore" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/frontend/.junie/memory/errors.md" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/frontend/.junie/memory/feedback.md" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/frontend/.junie/memory/language.json" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/frontend/.junie/memory/memory.version" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/frontend/.junie/memory/tasks.md" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/frontend/.vscode/extensions.json" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/frontend/README.md" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/frontend/env.d.ts" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/frontend/frontend.iml" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/frontend/index.html" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/frontend/package-lock.json" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/frontend/package.json" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/frontend/public/favicon.svg" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/frontend/public/icons.svg" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/frontend/pzvf.iml" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/frontend/src/App.vue" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/frontend/src/assets/hero.png" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/frontend/src/assets/vite.svg" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/frontend/src/assets/vue.svg" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/frontend/src/components/AdminPanel.vue" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/frontend/src/components/AuctionCard.vue" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/frontend/src/components/FooterBar.vue" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/frontend/src/components/HeaderNav.vue" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/frontend/src/components/HelloWorld.vue" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/frontend/src/components/ProductCard.vue" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/frontend/src/composables/useWebsiteMatadata.ts" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/frontend/src/main.ts" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/frontend/src/store/ProductStore.ts" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/frontend/src/style.css" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/frontend/tsconfig.app.json" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/frontend/tsconfig.json" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/frontend/tsconfig.node.json" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/frontend/vite.config.ts" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/package.json" beforeDir="false" />
-    </list>
+    <list default="true" id="4d8ba30c-d9fa-4736-9c3e-025a66ae472a" name="Changes" comment="Refactor to Qute + HTMS" />
     <option name="SHOW_DIALOG" value="false" />
     <option name="HIGHLIGHT_CONFLICTS" value="true" />
     <option name="HIGHLIGHT_NON_ACTIVE_CHANGELIST" value="false" />
@@ -107,7 +27,15 @@
     </option>
   </component>
   <component name="Git.Settings">
+    <option name="PREVIOUS_COMMIT_AUTHORS">
+      <list>
+        <option value="Jofairden &lt;jofairden@users.noreply.github.com&gt;" />
+      </list>
+    </option>
     <option name="RECENT_GIT_ROOT_PATH" value="$PROJECT_DIR$" />
+  </component>
+  <component name="MaliciousPackageCheckinHandlerState">
+    <option name="packageCheck" value="true" />
   </component>
   <component name="MavenImportPreferences">
     <option name="generalSettings">
@@ -122,61 +50,61 @@
   </component>
   <component name="NextEditCompletionFeaturesState">
     <decayedCancelled>
+      <entry key="MS100" value="0.0" />
+      <entry key="MS500" value="8.494139990857916E-147" />
+      <entry key="S2" value="9.621516801463791E-37" />
+      <entry key="S5" value="1.1320058942931651E-14" />
+      <entry key="S10" value="2.601006715376653E-7" />
+      <entry key="S30" value="0.02545334555911838" />
+      <entry key="S60" value="0.754220136375634" />
+      <entry key="M2" value="5.712889479858101" />
+      <entry key="M5" value="43.95132306056581" />
+      <entry key="M10" value="164.91406345651328" />
+      <entry key="M15" value="286.38942807128745" />
+      <entry key="M30" value="612.3047818376851" />
+      <entry key="H1" value="1228.7576975076697" />
+      <entry key="H2" value="2099.0427965518406" />
+      <entry key="H4" value="2913.7061392581545" />
+      <entry key="D1" value="3951.612415915206" />
+      <entry key="W1" value="4175.1955794287105" />
+    </decayedCancelled>
+    <decayedSelected>
       <entry key="MS100" value="1.0" />
       <entry key="MS500" value="1.0" />
       <entry key="S2" value="1.0" />
-      <entry key="S5" value="1.0000001754175747" />
-      <entry key="S10" value="1.0020763895526636" />
-      <entry key="S30" value="2.2778751520826512" />
-      <entry key="S60" value="7.803805531480802" />
-      <entry key="M2" value="18.566095932309068" />
-      <entry key="M5" value="72.50199347873593" />
-      <entry key="M10" value="214.00388306305572" />
-      <entry key="M15" value="341.01072895371885" />
-      <entry key="M30" value="668.0313111983801" />
-      <entry key="H1" value="1283.2507248110146" />
-      <entry key="H2" value="2144.257439610127" />
-      <entry key="H4" value="2943.352030241718" />
-      <entry key="D1" value="3954.405125448564" />
-      <entry key="W1" value="4171.37081873427" />
-    </decayedCancelled>
-    <decayedSelected>
-      <entry key="MS100" value="0.0" />
-      <entry key="MS500" value="0.0" />
-      <entry key="S2" value="8.578512903158782E-122" />
-      <entry key="S5" value="3.7442496988708875E-49" />
-      <entry key="S10" value="6.1190274544823545E-25" />
-      <entry key="S30" value="8.489735240995516E-9" />
-      <entry key="S60" value="9.216680243546978E-5" />
-      <entry key="M2" value="0.009884047896141368" />
-      <entry key="M5" value="0.23991806562599166" />
-      <entry key="M10" value="1.1593553754720616" />
-      <entry key="M15" value="2.489149711991924" />
-      <entry key="M30" value="7.599136914323998" />
-      <entry key="H1" value="17.314787786269296" />
-      <entry key="H2" value="28.88465326910903" />
-      <entry key="H4" value="38.38003565614394" />
-      <entry key="D1" value="49.36634171090308" />
-      <entry key="W1" value="51.613617432421115" />
+      <entry key="S5" value="1.0" />
+      <entry key="S10" value="1.0" />
+      <entry key="S30" value="1.0000000000291578" />
+      <entry key="S60" value="1.0000054013696884" />
+      <entry key="M2" value="1.0023927621620659" />
+      <entry key="M5" value="1.1360344257526438" />
+      <entry key="M10" value="1.872990501114072" />
+      <entry key="M15" value="3.0602170510407762" />
+      <entry key="M30" value="7.913456725038303" />
+      <entry key="H1" value="17.515155333789867" />
+      <entry key="H2" value="29.209793268246706" />
+      <entry key="H4" value="38.92903088505584" />
+      <entry key="D1" value="50.26918070323037" />
+      <entry key="W1" value="52.59909317483239" />
     </decayedSelected>
     <decayedShown>
-      <entry key="MS100" value="0.8950250709279725" />
-      <entry key="MS500" value="0.9780634734473393" />
-      <entry key="S2" value="0.9944701686732144" />
-      <entry key="S5" value="0.9977845616789338" />
-      <entry key="S10" value="1.0009633888621765" />
-      <entry key="S30" value="2.2766664483251016" />
-      <entry key="S60" value="7.801064586277196" />
-      <entry key="M2" value="18.571365575062792" />
-      <entry key="M5" value="72.73578517507222" />
-      <entry key="M10" value="215.15499570023684" />
-      <entry key="M15" value="343.490033882312" />
-      <entry key="M30" value="675.6184864229888" />
-      <entry key="H1" value="1300.5535633141742" />
-      <entry key="H2" value="2173.1326220301767" />
-      <entry key="H4" value="2981.7258771476218" />
-      <entry key="D1" value="4003.770150645627" />
-      <entry key="W1" value="4222.984239670985" />
+      <entry key="MS100" value="3.324499449188443E-12" />
+      <entry key="MS500" value="0.005062269396223958" />
+      <entry key="S2" value="0.2667388738395284" />
+      <entry key="S5" value="0.5894331068107987" />
+      <entry key="S10" value="0.7677457299534013" />
+      <entry key="S30" value="0.9411147894470877" />
+      <entry key="S60" value="1.7109270934504113" />
+      <entry key="M2" value="6.692301070637144" />
+      <entry key="M5" value="45.07503777544099" />
+      <entry key="M10" value="166.7764023060865" />
+      <entry key="M15" value="289.4385281156622" />
+      <entry key="M30" value="620.2058689767092" />
+      <entry key="H1" value="1246.2607110420042" />
+      <entry key="H2" value="2128.2429678761005" />
+      <entry key="H4" value="2952.6288678827923" />
+      <entry key="D1" value="4001.8802516498577" />
+      <entry key="W1" value="4227.794471727842" />
     </decayedShown>
   </component>
   <component name="ProblemsViewState">
@@ -204,6 +132,7 @@
     "codeWithMe.voiceChat.enabledByDefault": "false",
     "com.intellij.ml.llm.matterhorn.ej.ui.settings.DefaultModelSelectionForGA.v1": "true",
     "git-widget-placeholder": "qute",
+    "htmx.bundled.context.provider.enabled": "true",
     "ignore.virus.scanning.warn.message": "true",
     "javascript.preferred.runtime.type.id": "node",
     "junie.onboarding.icon.badge.shown": "true",
@@ -348,7 +277,7 @@
       <workItem from="1783272696548" duration="8308000" />
       <workItem from="1783681941507" duration="1323000" />
       <workItem from="1783683286466" duration="1548000" />
-      <workItem from="1783971062251" duration="396000" />
+      <workItem from="1783971062251" duration="491000" />
     </task>
     <task id="LOCAL-00001" summary="Initial commit">
       <option name="closed" value="true" />
@@ -390,7 +319,15 @@
       <option name="project" value="LOCAL" />
       <updated>1783274414563</updated>
     </task>
-    <option name="localTasksCounter" value="6" />
+    <task id="LOCAL-00006" summary="Refactor to Qute + HTMS">
+      <option name="closed" value="true" />
+      <created>1783971467295</created>
+      <option name="number" value="00006" />
+      <option name="presentableId" value="LOCAL-00006" />
+      <option name="project" value="LOCAL" />
+      <updated>1783971467295</updated>
+    </task>
+    <option name="localTasksCounter" value="7" />
     <servers />
   </component>
   <component name="TypeScriptGeneratedFilesManager">
@@ -408,7 +345,10 @@
     <MESSAGE value="Add support for hot reloads" />
     <MESSAGE value="README update" />
     <MESSAGE value="Retrieve website metadata from /api/site/metadata" />
-    <option name="LAST_COMMIT_MESSAGE" value="Retrieve website metadata from /api/site/metadata" />
+    <MESSAGE value="Refactor to Qute + HTMS" />
+    <option name="LAST_COMMIT_MESSAGE" value="Refactor to Qute + HTMS" />
+    <option name="OPTIMIZE_IMPORTS_BEFORE_PROJECT_COMMIT" value="true" />
+    <option name="REFORMAT_BEFORE_PROJECT_COMMIT" value="true" />
   </component>
   <component name="VueSettings">
     <option name="tsPluginPreviewEnabled" value="false" />
