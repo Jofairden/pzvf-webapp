@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html lang="nl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>{#insert title}Postzegelveiling Friesland | Postzegelhandel H. Zondervan{/insert}</title>
+    {#bundle /}
+</head>
+<body>
+<div class="container">
+    <header>
+        <h1>📬 Postzegelhandel H. Zondervan</h1>
+        <nav style="margin-bottom: 2rem; display: flex; gap: 1rem;">
+            <a href="/">Home</a>
+            <a href="/about">About Our Collection</a>
+            <a href="/cart">Shopping Cart</a>
+        </nav>
+    </header>
+
+    {#insert body}
+    <p>Default fallback content if a page forgets to provide a body.</p>
+    {/insert}
+
+    <footer style="margin-top: 4rem; border-top: 1px solid #ddd; padding-top: 1rem; color: #718096; font-size: 0.9rem;">
+        &copy; 2026 Heritage Stamp Boutique. All rights reserved.
+    </footer>
+</div>
+</body>
+</html>

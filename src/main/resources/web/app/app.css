@@ -1,0 +1,32 @@
+body { font-family: system-ui, sans-serif; background: #f4f4f7; color: #333; margin: 0; padding: 2rem; }
+.container { max-width: 1200px; margin: 0 auto; }
+header { margin-bottom: 2rem; border-bottom: 2px solid #ddd; padding-bottom: 1rem; }
+
+/* Filter Button Styling */
+.filter-group { display: flex; gap: 0.5rem; margin-bottom: 2rem; }
+.filter-btn { padding: 0.5rem 1.5rem; border: 1px solid #ccc; background: white; cursor: pointer; border-radius: 4px; font-weight: bold; }
+.filter-btn:hover { background: #e2e8f0; }
+
+/* Responsive Square 3x3 Grid Layout */
+.grid-container {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(280px, 1fr));
+    gap: 1.5rem;
+}
+
+/* Square Product Tiles */
+.stamp-tile {
+    background: white;
+    border: 1px solid #e2e8f0;
+    border-radius: 8px;
+    padding: 1.5rem;
+    box-shadow: 0 4px 6px -1px rgba(0,0,0,0.05);
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    aspect-ratio: 1 / 1; /* Forces strict square dimensions */
+}
+.stamp-badge { align-self: flex-start; background: #edf2f7; padding: 0.25rem 0.5rem; border-radius: 4px; font-size: 0.8rem; font-weight: bold; }
+.stamp-title { font-size: 1.25rem; font-weight: bold; margin: 0.5rem 0; }
+.stamp-meta { color: #718096; font-size: 0.9rem; }
+.stamp-price { font-size: 1.5rem; font-weight: bold; color: #2b6cb0; margin-top: auto; }

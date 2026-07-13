@@ -1,0 +1,31 @@
+{#include base.html}
+
+    {#title}Postzegelhandel H. Zondervan{/title}
+
+    {#body}
+        <div class="filter-group">
+            <button class="filter-btn" hx-get="/filter?category=All" hx-target="#product-grid">All Items</button>
+            <button class="filter-btn" hx-get="/filter?category=Rare" hx-target="#product-grid">Rare</button>
+            <button class="filter-btn" hx-get="/filter?category=Historical" hx-target="#product-grid">Historical</button>
+            <button class="filter-btn" hx-get="/filter?category=International" hx-target="#product-grid">International</button>
+        </div>
+
+        <div id="product-grid" class="grid-container">
+            {#fragment id=gridItems}
+                {#for stamp in stamps}
+                    <div class="stamp-tile">
+                        <span class="stamp-badge">{stamp.category}</span>
+                        <div>
+                            <div class="stamp-title">{stamp.title}</div>
+                            <div class="stamp-meta">Issued: {stamp.issuedYear}</div>
+                        </div>
+                        <div class="stamp-price">{stamp.price}</div>
+                    </div>
+                {#else}
+                    <p>No stamps available in this category.</p>
+                {/for}
+            {/fragment}
+        </div>
+    {/body}
+
+{/include}

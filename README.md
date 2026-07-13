@@ -1,74 +1,62 @@
-# About the application
-This is an application that uses Quarkus to serve the Postzegelveiling Friesland website.
+# pzvf
 
-It uses a frontend written in Typescript using Vite and VueJS and a backend written in Kotlin using Quarkus.
+This project uses Quarkus, the Supersonic Subatomic Java Framework.
 
-Both layers are glued together by having Vite output the frontend distribution to the `backend/src/main/resources/META-INF/resources` directory, which is natively served by Quarkus.
+If you want to learn more about Quarkus, please visit its website: <https://quarkus.io/>.
 
-The frontend is still separately managed in its own directory and can even be started separately using Vite.
+## Running the application in dev mode
 
-The Vite configuration adds the Quarkus backend as its own proxy, enabling the frontend to communicate with the backend at the `/api` subpath.
+You can run your application in dev mode that enables live coding using:
 
-A major benefit of this approach is that the frontend can be developed and tested independently of the backend and vice versa,
+```shell script
+./mvnw quarkus:dev
+```
 
-on top of that the entire application can be deployed as a single JAR file leveraging Quarkus's native image capabilities.
+> **_NOTE:_**  Quarkus now ships with a Dev UI, which is available in dev mode only at <http://localhost:8080/q/dev/>.
 
-And also because I primarily wanted to write the backend using Kotlin.
+## Packaging and running the application
 
-# Installation requirements
-- Quarkus CLI
-- Node
-- Maven
-- Typescript
+The application can be packaged using:
 
-## Installation instructions
-### Windows
-**Quarkus CLI**
-`choco install quarkus-cli`
+```shell script
+./mvnw package
+```
 
-**Maven**
-`choco install maven`
+It produces the `quarkus-run.jar` file in the `target/quarkus-app/` directory.
+Be aware that it’s not an _über-jar_ as the dependencies are copied into the `target/quarkus-app/lib/` directory.
 
-**NodeJS**
-`choco install nodejs` 
+The application is now runnable using `java -jar target/quarkus-app/quarkus-run.jar`.
 
-**Typescript**
-`npm install -g typescript`
+If you want to build an _über-jar_, execute the following command:
 
-### Mac
-**Quarkus CLI**
-`brew install quarkus-cli`
+```shell script
+./mvnw package -Dquarkus.package.jar.type=uber-jar
+```
 
-**Maven**
-`brew install maven`
+The application, packaged as an _über-jar_, is now runnable using `java -jar target/*-runner.jar`.
 
-**NodeJS**
-`brew install node`
+## Creating a native executable
 
-**Typescript**
-`npm install -g typescript`
+You can create a native executable using:
 
-### Linux
-**Quarkus CLI**
-`sudo apt install quarkus-cli`
+```shell script
+./mvnw package -Dnative
+```
 
-**Maven**
-`sudo apt install maven`
+Or, if you don't have GraalVM installed, you can run the native executable build in a container using:
 
-**NodeJS**
-`sudo apt install nodejs`
+```shell script
+./mvnw package -Dnative -Dquarkus.native.container-build=true
+```
 
-**Typescript**
-`sudo npm install -g typescript`
+You can then execute your native executable with: `./target/pzvf-1.0.0-SNAPSHOT-runner`
 
-# Running the application
-Run `npm run dev` to start the application from the root directory.
-The application will be available at `http://localhost:8080`.
+If you want to learn more about building native executables, please consult <https://quarkus.io/guides/maven-tooling>.
 
-## Running the backend
-The easiest way to run the backend is to use the Quarkus CLI with the command: `quarkus dev`.
+## Provided Code
 
-## Running the frontend
-The frontend can be run using `npm run dev` from the `frontend` directory.
-The frontend will be available at `http://localhost:5173`.
-**Note**: Running the frontend will proxy requests to the backend at `http://localhost:8080/api`. So you must start the backend in a separate terminal.
+### REST
+
+Easily start your REST Web Services
+
+[Related guide section...](https://quarkus.io/guides/getting-started-reactive#reactive-jax-rs-resources)
