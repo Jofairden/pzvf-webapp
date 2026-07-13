@@ -1,6 +1,7 @@
 import { createApp } from 'vue'
 import './style.css'
 import App from './App.vue'
+import { createPinia } from 'pinia';
 
 if (import.meta.env.DEV) {
     const quarkusDevWs = new WebSocket('ws://localhost:8080/quarkus/live-reload')
@@ -13,4 +14,7 @@ if (import.meta.env.DEV) {
         }
     }
 }
-createApp(App).mount('#app')
+const app = createApp(App);
+const pinia = createPinia();
+app.use(pinia);
+app.mount('#app');

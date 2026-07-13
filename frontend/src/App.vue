@@ -1,116 +1,35 @@
 <script setup lang="ts">
-import {ref, onMounted} from 'vue'
+import {ref, onMounted, computed} from 'vue'
 
 import HeaderNav from './components/HeaderNav.vue'
 import ProductCard from './components/ProductCard.vue'
 import AuctionCard from './components/AuctionCard.vue'
 import FooterBar from './components/FooterBar.vue'
 import {useWebsiteMetadata} from "./composables/useWebsiteMatadata.ts";
+import AdminPanel from "./components/AdminPanel.vue";
+import {useProductStore} from "./store/ProductStore.ts";
 
-type Stamp = {
-  id: number
-  title: string
-  country: string
-  year: number
-  price: number
-  image: string
-}
-
-type Auction = {
-  id: number
-  title: string
-  endsAt: number // epoch ms
-  currentBid: number
-  image: string
-}
-
-const activeTab = ref<'shop' | 'auctions'>('shop')
+const activeTab = ref<'shop' | 'auctions' | 'admin'>('shop'); // Add 'admin' tab
 const {websiteTitle, fetchMetadata} = useWebsiteMetadata()
-onMounted(async () => {
-  await fetchMetadata()
-})
 
-const stamps = ref<Stamp[]>([
-  {
-    id: 1,
-    title: 'Penny Black',
-    country: 'United Kingdom',
-    year: 1840,
-    price: 499.0,
-    image:
-        'https://upload.wikimedia.org/wikipedia/commons/thumb/e/e1/PennyBlack_new.jpg/320px-PennyBlack_new.jpg',
-  },
-  {
-    id: 2,
-    title: 'Inverted Jenny',
-    country: 'USA',
-    year: 1918,
-    price: 1200.0,
-    image:
-        'https://upload.wikimedia.org/wikipedia/commons/thumb/2/2c/Inverted_Jenny_24c_airmail_stamp.jpg/320px-Inverted_Jenny_24c_airmail_stamp.jpg',
-  },
-  {
-    id: 3,
-    title: 'Blue Mauritius',
-    country: 'Mauritius',
-    year: 1847,
-    price: 980.0,
-    image:
-        'https://upload.wikimedia.org/wikipedia/commons/thumb/8/83/Mauritius_Post_Office_2d_blue.jpg/320px-Mauritius_Post_Office_2d_blue.jpg',
-  },
-  {
-    id: 4,
-    title: 'Zeppelin Airmail',
-    country: 'Germany',
-    year: 1931,
-    price: 210.0,
-    image:
-        'https://upload.wikimedia.org/wikipedia/commons/thumb/9/94/1931_Zeppelin_stamp.jpg/320px-1931_Zeppelin_stamp.jpg',
-  },
-])
-
-const auctions = ref<Auction[]>([
-  {
-    id: 11,
-    title: 'Swiss Helvetia 1907',
-    endsAt: Date.now() + 1000 * 60 * 60 * 6 + 1000 * 45, // 6h 45s
-    currentBid: 75.0,
-    image:
-        'https://upload.wikimedia.org/wikipedia/commons/thumb/2/21/Stamp_Switzerland_1907.jpg/320px-Stamp_Switzerland_1907.jpg',
-  },
-  {
-    id: 12,
-    title: 'Japan Koban 1888',
-    endsAt: Date.now() + 1000 * 60 * 12 + 1000 * 30, // 12m 30s
-    currentBid: 340.0,
-    image:
-        'https://upload.wikimedia.org/wikipedia/commons/thumb/b/bc/Japan_koban_stamp.jpg/320px-Japan_koban_stamp.jpg',
-  },
-  {
-    id: 13,
-    title: 'Canada Queen Victoria',
-    endsAt: Date.now() + 1000 * 60 * 60 * 24 + 1000 * 5, // 24h 5s
-    currentBid: 155.0,
-    image:
-        'https://upload.wikimedia.org/wikipedia/commons/thumb/3/3b/Canada_stamp_1897.jpg/320px-Canada_stamp_1897.jpg',
-  },
-])
+const productStore = useProductStore();
 
 const query = ref('')
 const country = ref('')
 
-const filteredStamps = () =>
-    stamps.value.filter(
-        (s) =>
-            (!query.value || s.title.toLowerCase().includes(query.value.toLowerCase())) &&
-            (!country.value || s.country === country.value)
-    )
+onMounted(async () => {
+  await fetchMetadata();
+  await productStore.fetchProducts();
+  await productStore.fetchAuctions();
+});
+
+const filteredStamps = computed(() =>
+    productStore.filteredStamps(query.value, country.value)
+);
 </script>
 
 <template>
-  <HeaderNav @navigate="(tab) => (activeTab = tab)"
-             :active="activeTab"
-             :title="websiteTitle"/>
+  <HeaderNav @navigate="(tab) => (activeTab = tab)" :active="activeTab" :title="websiteTitle"/>
 
   <main class="container">
     <section v-if="activeTab === 'shop'" class="panel">
@@ -132,11 +51,11 @@ const filteredStamps = () =>
       </header>
 
       <div class="grid">
-        <ProductCard v-for="s in filteredStamps()" :key="s.id" :stamp="s"/>
+        <ProductCard v-for="s in filteredStamps" :key="s.id" :stamp="s"/>
       </div>
     </section>
 
-    <section v-else class="panel">
+    <section v-else-if="activeTab === 'auctions'" class="panel">
       <header class="panel-header">
         <div>
           <h1>Auctions</h1>
@@ -145,8 +64,12 @@ const filteredStamps = () =>
       </header>
 
       <div class="grid">
-        <AuctionCard v-for="a in auctions" :key="a.id" :auction="a"/>
+        <AuctionCard v-for="a in productStore.auctions" :key="a.id" :auction="a"/>
       </div>
+    </section>
+
+    <section v-else-if="activeTab === 'admin'" class="panel">
+      <AdminPanel/>
     </section>
   </main>
 

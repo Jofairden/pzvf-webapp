@@ -1,72 +1,42 @@
-<script setup lang="ts">
-
-const props = defineProps<{
-  active: 'shop' | 'auctions',
-  title: string
-}>()
-
-const emit = defineEmits<{
-  (e: 'navigate', tab: 'shop' | 'auctions'): void
-}>()
-
-const go = (tab: 'shop' | 'auctions') => emit('navigate', tab)
-</script>
-
+<!-- src/components/HeaderNav.vue -->
 <template>
-  <nav class="topbar">
-    <div class="brand">
-      <span class="logo">📮</span>
-      <strong>{{ props.title || 'Postzegelhandel H. Zondervan Friesland' }}</strong>
-    </div>
-    <ul class="tabs">
-      <li>
-        <button :class="{ active: props.active === 'shop' }" @click="go('shop')">Shop</button>
-      </li>
-      <li>
-        <button :class="{ active: props.active === 'auctions' }" @click="go('auctions')">
-          Auctions
-        </button>
-      </li>
+  <nav class="header-nav">
+    <ul>
+      <li @click="$emit('navigate', 'shop')" :class="{ active: active === 'shop' }">Shop</li>
+      <li @click="$emit('navigate', 'auctions')" :class="{ active: active === 'auctions' }">Auctions</li>
+      <li @click="$emit('navigate', 'admin')" :class="{ active: active === 'admin' }">Admin</li> <!-- Add Admin tab -->
     </ul>
   </nav>
 </template>
 
+<script setup lang="ts">
+defineProps<{
+  active: string;
+  title: string;
+}>();
+</script>
+
 <style scoped>
-.topbar {
-  position: sticky;
-  top: 0;
-  z-index: 10;
-  backdrop-filter: blur(8px);
-  background: color-mix(in oklch, var(--bg) 80%, transparent);
+.header-nav {
+  background: var(--bg);
+  padding: 10px 20px;
   border-bottom: 1px solid var(--border);
 }
-.brand {
+
+ul {
+  list-style-type: none;
   display: flex;
-  align-items: center;
-  gap: 10px;
-  padding: 12px 20px;
-  font-size: 18px;
+  gap: 20px;
 }
-.logo { font-size: 20px }
-.tabs {
-  display: flex;
-  list-style: none;
-  gap: 6px;
-  margin: 0;
-  padding: 0 12px 12px 12px;
-}
-.tabs button {
-  font: inherit;
-  color: var(--text-h);
-  background: var(--code-bg);
-  border: 1px solid var(--border);
-  padding: 8px 14px;
-  border-radius: 999px;
+
+li {
   cursor: pointer;
+  padding: 5px 10px;
+  border-radius: 8px;
+  transition: background-color 0.3s;
 }
-.tabs button.active {
-  color: var(--bg);
-  background: var(--accent);
-  border-color: var(--accent-border);
+
+li.active {
+  background-color: var(--active-bg);
 }
 </style>
