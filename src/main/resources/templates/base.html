@@ -13,12 +13,19 @@
         <nav style="margin-bottom: 2rem; display: flex; gap: 1rem;">
             <a href="/">Home</a>
             <a href="/about">About Our Collection</a>
-            <a href="/cart">Shopping Cart</a>
+            {#fragment id = cartHeader}
+                <div id="cart-indicator">
+                    <a href="/cart"
+                       style="background: #2b6cb0; color: white; padding: 0.5rem 1rem; border-radius: 20px; text-decoration: none;">
+                        🛒 Cart ({cart.getTotalItems() ?: 0}) — ${cart.totalPrice ?: "0.00"}
+                    </a>
+                </div>
+            {/fragment}
         </nav>
     </header>
 
     {#insert body}
-    <p>Default fallback content if a page forgets to provide a body.</p>
+        <p>Default fallback content if a page forgets to provide a body.</p>
     {/insert}
 
     <footer style="margin-top: 4rem; border-top: 1px solid #ddd; padding-top: 1rem; color: #718096; font-size: 0.9rem;">

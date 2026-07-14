@@ -2,6 +2,7 @@
 .junie
 .quarkus
 src/main/resources/META-INF
+node_modules/
 
 #Maven
 target/

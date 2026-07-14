@@ -20,6 +20,12 @@
                             <div class="stamp-meta">Issued: {stamp.issuedYear}</div>
                         </div>
                         <div class="stamp-price">{stamp.price}</div>
+                        <button hx-post="/cart/add?name={stamp.title}&price={stamp.price}"
+                                hx-target="#cart-indicator"
+                                hx-swap="outerHTML"
+                                style="margin-top: 1rem; background: #e2e8f0; border: none; padding: 0.5rem; border-radius: 4px; font-weight: bold; cursor: pointer; width: 100%;">
+                            Add to Cart
+                        </button>
                     </div>
                 {#else}
                     <p>No stamps available in this category.</p>
