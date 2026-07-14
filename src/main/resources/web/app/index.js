@@ -5,4 +5,9 @@ import htmx from 'htmx.org';
 window.htmx = htmx;
 htmx.process(document.body);
 
+// Re-process any newly swapped-in content so HTMX attributes remain active
+document.body.addEventListener('htmx:afterSwap', (event) => {
+    htmx.process(event.detail.target);
+});
+
 console.log("HTMX is successfully initialized and listening!");
